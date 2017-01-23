@@ -1,5 +1,3 @@
-Welcome to the pokeminer wiki!
-
 ## Getting Started Tips & FAQs
 
 **PokeMiner Upgrading**
