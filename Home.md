@@ -66,7 +66,8 @@ from: `self.api.activate_hash_server(config.HASH_KEY)`
 to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
 
 In your `config.py`:
-`HASH_KEY = {'keyaaa', 'keybbb'}`
+
+```HASH_KEY = {'keyaaa', 'keybbb'}```
 
 Note: pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
