@@ -9,6 +9,19 @@ git pull
 pip3 install -U -r requirements.txt
 ```
 
+**Installing Python 3.6 on Linux**
+```
+wget https://www.python.org/ftp/python/3.6.0/Python-3.6.0.tgz
+tar xvf Python-3.6.0.tgz
+cd Python-3.6.0
+./configure --enable-optimizations
+make
+make altinstall
+apt-get install libmysqlclient-dev libmariadbclient-dev
+pip3.6 install ConfigParser
+pip3.6 install mysqlclient
+```
+
 **Q. I get an install error on some of the optional requirements.  How can I install them?**
 
 Windows: 
