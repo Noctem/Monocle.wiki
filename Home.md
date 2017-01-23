@@ -77,7 +77,7 @@ The console display is based on pickle data stored inside the cell ids.  The web
 
 **Q. What does the `--no-pickle` flag do?**
 
-This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead).  If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in spawns.pickle.      Cell (MORE) points don't show up on the map (they are loaded from the database).
+This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead).  If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in `spawns.pickle`.      Cell (MORE) points don't show up on the map.
 
 **Q. What does the `--bootstrap` flag do?**
 
