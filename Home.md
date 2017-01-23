@@ -2,7 +2,7 @@
 
 **PokeMiner Upgrading**
 
-The `develop` branch changes almost daily.  To you ensure you are on the most recent `develop` build, from your pokeminer directory:
+The `develop` branch changes almost daily.  To ensure you are on the most recent `develop` build, from your pokeminer directory:
 ```
 git checkout develop
 git pull
