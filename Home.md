@@ -32,7 +32,7 @@ Make sure your packages are up to date.  If you need to use socks for proxies, u
 
 **Q. What mapping tools can I use to create polygon boundaries?** 
 
-Using Bing Maps allows you to right click an area to get easily get lat/long coordinates.
+Using Bing Maps allows you to right click an area to easily copy lat/long coordinates.
 
 Optionally, here are a couple of tools that will let you create the full boundaries:
 * http://codepen.io/bgus/full/dXxLjp/ - Codepen Geofence Generator
