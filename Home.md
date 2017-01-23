@@ -32,11 +32,11 @@ Make sure your packages are up to date.  If you need to use socks for proxies, u
 
 **Q. What mapping tools can I use to create polygon boundaries?** 
 
-Using Bing Maps allows you to right click an area to get easily get long/lat coordinates.
+Using Bing Maps allows you to right click an area to get easily get lat/long coordinates.
 
 Optionally, here are a couple of tools that will let you create the full boundaries:
-* http://codepen.io/bgus/full/dXxLjp/
-* http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
+* http://codepen.io/bgus/full/dXxLjp/ - Codepen Geofence Generator
+* http://geojson.io/  (note lat/long is reversed in the json) -- good for saving and later editing
 
 **Q: What is the format to use for my accounts in config.py if they all have same passwords/provider?**
 
