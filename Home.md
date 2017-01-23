@@ -11,9 +11,11 @@ pip3 install -U -r requirements.txt
 
 **Q. I get an error on some of the optional requirements.  How can I install them?**
 
-Windows Users: See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
+Windows: 
+See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
 
-Linux Users: Make sure your packages are up to date.  If you need to use socks for proxies, uninstall uvloop. 
+Linux: 
+Make sure your packages are up to date.  If you need to use socks for proxies, uninstall uvloop. 
 
 **Q. What mapping tools can I use to create my polygon boundaries?** 
 
