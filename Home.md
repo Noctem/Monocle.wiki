@@ -56,12 +56,13 @@ Dots meaning:
         * = sending a notification
         ~ = encountering a Pokémon
         I = initial, haven't done anything yet
-        ^ = waiting to log in (limited by SIMULTANEOUS_LOGINS)
+        ∨ = waiting to log in (limited by SIMULTANEOUS_LOGINS)
+        ∧ = waiting to start app simulation (limited by SIMULTANEOUS_SIMULATION)
         ∞ = bootstrapping
         L = logging in
         A = simulating app startup
         T = completing the tutorial
-        X = something bad happened (check the logs)
+        X = something bad happened
         H = waiting for the next period on the hashing server
         C = CAPTCHA
 ```
