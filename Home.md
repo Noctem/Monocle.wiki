@@ -9,7 +9,7 @@ git pull
 pip3 install -U -r requirements.txt
 ```
 
-**Q. I get an error on some of the optional requirements.  How can I install them?**
+**Q. I get an install error on some of the optional requirements.  How can I install them?**
 
 Windows: 
 See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
