@@ -17,10 +17,11 @@ See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3
 
 **Q. What mapping tools can I use to create my polygon boundaries?** 
 
-Here are a couple that will work:
+Using Bing Maps allows you to right click an area to get easily get boundary coordinates.
+
+Optionally, here are a couple of tools that will let you create the full boundaries:
 * http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
 * https://www.keene.edu/campus/maps/tool/
-Note: You can also easily use Bing Maps and right click to get boundary coordinates.
 
 **Q: What is the format to use for my accounts in config.py if they all have same passwords/provider?**
 
