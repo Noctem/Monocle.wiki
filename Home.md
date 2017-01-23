@@ -48,7 +48,7 @@ Dots meaning:
         L = logging in
         A = simulating app startup
         T = completing the tutorial
-        X = something bad happened
+        X = something bad happened (check the logs)
         H = waiting for the next period on the hashing server
         C = CAPTCHA
 ```
@@ -66,9 +66,7 @@ from: `self.api.activate_hash_server(config.HASH_KEY)`
 to: `self.api.activate_hash_server(choice(config.HASH_KEY))`
 
 In your `config.py`:
-```
-HASH_KEY = {'keyaaa', 'keybbb'} 
-```
+`HASH_KEY = {'keyaaa', 'keybbb'}`
 
 Note: pgoapi's mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
@@ -78,7 +76,7 @@ Yes, for now the easiest thing is to copy the contents (except pickle files) to 
 
 **Q. What are the differences between known/unknown count in console display vs. map display?**
 
-The console display is based on pickle data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
+The console display is based on pickle file data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer uses those so that it has places to go when it hasn't seen enough pokemon to have many points.  
 
 **Q. What does the `--no-pickle` flag do?**
 
