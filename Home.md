@@ -9,17 +9,19 @@ git pull
 pip3 install -U -r requirements.txt
 ```
 
-**Q. I get an error on Windows with many of the optional requirements.  How can I install them?**
+**Q. I get an error on some of the optional requirements.  How can I install them?**
 
-See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
+Windows Users: See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3 install [filename]` . Uvloop is not supported on Windows.
+
+Linux Users: Make sure your packages are up to date.  If you need to use socks for proxies, uninstall uvloop. 
 
 **Q. What mapping tools can I use to create my polygon boundaries?** 
 
 Using Bing Maps allows you to right click an area to get easily get boundary coordinates.
 
 Optionally, here are a couple of tools that will let you create the full boundaries:
+* http://codepen.io/bgus/full/dXxLjp/
 * http://geojson.io/  (note long/lat is reversed in the json) -- good for saving and later editing
-* https://www.keene.edu/campus/maps/tool/
 
 **Q: What is the format to use for my accounts in config.py if they all have same passwords/provider?**
 
