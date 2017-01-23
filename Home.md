@@ -112,7 +112,7 @@ GIVE_UP_KNOWN = 75   # try to find a worker for a known spawn for this many seco
 GIVE_UP_UNKNOWN = 60 # try to find a worker for an unknown point for this many seconds before giving up
 SKIP_SPAWN = 90      # don't even try to find a worker for a spawn if the spawn time was more than this many seconds ago
 ```
-If a pokemon spawned 90s ago and no worker was able to go there in that 90s it will skip.  It skips that point if it spawned more than 90 seconds ago.
+If a pokemon spawned 90s ago and no worker was able to go there in that 90s it will skip that point.  
 
 So with SKIP_TIME at 90, it's iterating through the spawn points and it sees that the spawn point spawned 91 seconds ago, it skips it without even trying to find a worker. The next one spawned 89 seconds ago so it starts trying to find a worker, if there aren't any workers that can get to it under the speed limit it waits a couple seconds and tries again until GIVE_UP seconds have passed since the time it started trying.
 
