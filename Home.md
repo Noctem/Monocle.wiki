@@ -17,7 +17,7 @@ See http://www.lfd.uci.edu/~gohlke/pythonlibs/ for most of the files.  Use `pip3
 Linux: 
 Make sure your packages are up to date.  If you need to use socks for proxies, uninstall uvloop. 
 
-**Q. What mapping tools can I use to create my polygon boundaries?** 
+**Q. What mapping tools can I use to create polygon boundaries?** 
 
 Using Bing Maps allows you to right click an area to get easily get boundary coordinates.
 
