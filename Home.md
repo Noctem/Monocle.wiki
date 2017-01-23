@@ -150,3 +150,4 @@ MINIMUM_SCORE = 0.9
 NOTIFY_IDS = tuple(range(1, 152))
 IGNORE_RARITY = True
 ```
+[_more examples needed here_]
