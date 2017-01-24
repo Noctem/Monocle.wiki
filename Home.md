@@ -17,6 +17,9 @@ cd Python-3.6.0
 ./configure --enable-optimizations
 make
 make altinstall
+```
+Optional for Mysql/MariaDB:
+```
 apt-get install libmysqlclient-dev libmariadbclient-dev
 pip3.6 install ConfigParser
 pip3.6 install mysqlclient
