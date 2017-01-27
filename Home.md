@@ -2,7 +2,7 @@
 
 **Monocle Upgrading**
 
-The `develop` branch changes almost daily.  To ensure you are on the most recent `develop` build, from your monocle directory:
+The `develop` branch changes almost daily.  To ensure you are on the most recent `develop` build, from your base monocle directory:
 ```
 git checkout develop
 git pull
