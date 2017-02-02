@@ -14,8 +14,5 @@
   * especially Discord, Facebook, and Boxcar.
 * More options for notification decisions
   * like IV required per Pokémon
-* Better config handling
-  * Allow providing config location as an argument
-  * Don't bundle it in package installations
 * Improve performance and code quality wherever possible.
 * More and better documentation.
