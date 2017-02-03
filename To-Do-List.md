@@ -1,5 +1,5 @@
 * Add tests and expand the Travis settings
-* Port web.py from Flask to [Sanic](https://github.com/channelcat/sanic)
+* ~~Port web.py from Flask to [Sanic](https://github.com/channelcat/sanic)~~ (will be pushed soon)
 * Optionally display Pokémon with unknown expiration times (on a separate layer)
 * Better config handling
   * Allow providing config location as an argument
