@@ -1,5 +1,4 @@
 * Add tests and expand the Travis settings
-* ~~Port web.py from Flask to [Sanic](https://github.com/channelcat/sanic)~~ (will be pushed soon)
 * Optionally display Pokémon with unknown expiration times (on a separate layer)
 * Better config handling
   * Allow providing config location as an argument
@@ -12,6 +11,7 @@
   * caching, indexing, and different queries are all worth exploring
 * Add support for more notification services
   * especially Discord, Facebook, and Boxcar.
+* More asyncio
 * More options for notification decisions
   * like IV required per Pokémon
 * Improve performance and code quality wherever possible.
