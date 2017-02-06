@@ -6,3 +6,7 @@
 # Alternative Frontend(s)
 
 * https://github.com/BassieWouters2/PokeMiner-PGM-Standalone-Frontend
+
+# Notifications via Webhook
+
+* https://github.com/kvangent/PokeAlarm
