@@ -8,13 +8,16 @@ What you do is you download pycryptodomex and remove the #include alloca.h.
  `rm pycryptodomex-3.4.3.tar.gz`
  `cd pycryptodomex-3.4.3/src`
  `vi pycrypto_common.h`
+
 remove the line with #include <alloca.h> (in my case line 48)
 save and exit. (:wq)
 
 Repack the pycryptodomex-3.4.3 folder.
+
 `tar -zcvf pycryptodomex-3.4.3.tar.gz pycryptodomex-3.4.3/`
 
 now you should be all set to install pycryptodomex using the following command
+
 `sudo pip3 install pycryptodomex-3.4.3.tar.gz`
 
 After this you should be able to do sudo pip3 install -r requirements.txt and get the rest of the dependencies.
