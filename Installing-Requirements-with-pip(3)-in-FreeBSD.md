@@ -13,7 +13,7 @@ What you do is you download pycryptodomex and remove the #include alloca.h.
 
 `vi pycrypto_common.h`
 
-remove the line with #include "\<alloca.h\>" (in my case line 48)
+remove the line with #include \<alloca.h\> (in my case line 48)
 save and exit. (:wq)
 
 Repack the pycryptodomex-3.4.3 folder.
