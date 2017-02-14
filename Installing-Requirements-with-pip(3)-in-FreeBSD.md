@@ -4,13 +4,14 @@ Its a dependency that cannot be met due to the fact that alloca.h is not a part 
 What you do is you download pycryptodomex and remove the #include alloca.h.
 
 `sudo pip3 download pycryptodomex`
- `tar zxvf pycryptodomex-3.4.3.tar.gz`
 
- `rm pycryptodomex-3.4.3.tar.gz`
+`tar zxvf pycryptodomex-3.4.3.tar.gz`
 
- `cd pycryptodomex-3.4.3/src`
+`rm pycryptodomex-3.4.3.tar.gz`
 
- `vi pycrypto_common.h`
+`cd pycryptodomex-3.4.3/src`
+
+`vi pycrypto_common.h`
 
 remove the line with #include <alloca.h> (in my case line 48)
 save and exit. (:wq)
