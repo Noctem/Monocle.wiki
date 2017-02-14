@@ -3,7 +3,7 @@ When you try to do pip install -r requiremenst.txt in freebsd you will get a lon
 Its a dependency that cannot be met due to the fact that alloca.h is not a part of free bsd. But luckily it is not needed either.
 What you do is you download pycryptodomex and remove the #include alloca.h.
 
-` sudo pip3 download pycryptodomex`
+`sudo pip3 download pycryptodomex`
  `tar zxvf pycryptodomex-3.4.3.tar.gz`
  `rm pycryptodomex-3.4.3.tar.gz`
  `cd pycryptodomex-3.4.3/src`
