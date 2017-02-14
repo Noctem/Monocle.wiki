@@ -5,8 +5,11 @@ What you do is you download pycryptodomex and remove the #include alloca.h.
 
 `sudo pip3 download pycryptodomex`
  `tar zxvf pycryptodomex-3.4.3.tar.gz`
+
  `rm pycryptodomex-3.4.3.tar.gz`
+
  `cd pycryptodomex-3.4.3/src`
+
  `vi pycrypto_common.h`
 
 remove the line with #include <alloca.h> (in my case line 48)
