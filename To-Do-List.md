@@ -17,3 +17,5 @@
   * like IV required per Pokémon
 * Improve performance and code quality wherever possible.
 * More and better documentation.
+* Internationalization
+  * Help would be appreciated with this if you're familiar with [Python internationalization best practices](https://docs.python.org/3.6/library/i18n.html) and with the translations once the necessary code is ready.
