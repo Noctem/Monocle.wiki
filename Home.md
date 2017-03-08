@@ -11,6 +11,8 @@ pip3 install -U -r requirements.txt
 
 **Installing Python 3.6 on Linux**
 ```
+apt-get update
+apt-get install build-essential libssl-dev libssl1.0.0 libgeos-c1
 wget https://www.python.org/ftp/python/3.6.0/Python-3.6.0.tgz
 tar xvf Python-3.6.0.tgz
 cd Python-3.6.0
