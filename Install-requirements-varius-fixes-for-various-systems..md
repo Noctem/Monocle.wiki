@@ -32,8 +32,11 @@ sudo ls -lzlib --verbose
 If you do you need to make some symlinks i did the following on a 64bit system.
 
 locate libz.so
+
 sudo ln -s /usr/lib64/libz.so.1.2.8 /usr/lib64/libzlib.so
+
 locate python3.5m
+
 sudo ln -s /usr/lib64/libpython3.5m.so.1.0 /usr/lib64/libpython3.5m.so
 
 
