@@ -12,7 +12,7 @@ sudo dnf system-upgrade reboot
 I just did a history 100 for the commands that made it work.
 I did tons of stuff that fixed the errors for me but here is the most important ones.
 
-I did not have a command called python3 and python3.5 was installed on the system so i did. I cant remember 
+I did not have a command called python3 and python3.5 was installed on the system so i did:  
 sudo dnf reinstall python3.5
 sudo dnf reinstall python3
 
