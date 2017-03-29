@@ -3,7 +3,7 @@
 the following command will create a blacklist set which is used by the firewall to lock them out
 ```bash
 ipset create blacklist hash:net
-curl https://blist.devkat.org/blacklist.json | jq '.[] | "\(.[0])-\(.[1])"' | tr -d '"' | xargs -n1 ipset add blacklist
+curl https://blist.devkat.org/blacklist.json | jq '.[] | "\(.[0])-\(.[1])"' | tr -d '"' | xargs -n1 ipset add blacklist 2>/dev/null
 iptables -A INPUT -p tcp -m multiport --dports 80,443,5000 -m set --match-set blacklist src -j DROP
 ```
 as the list may be updated from time to time you may want to rerun the second command
