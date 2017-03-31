@@ -94,7 +94,7 @@ Yes, for now the easiest thing is to copy the contents (except pickle files) to 
 
 **Q. What are the differences between known/unknown/more count in console display vs. map display?**
 
-The console display is based on pickle file data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Pokeminer will add those to the more queue so that it has places to go when runs out of unknown or if enabled in the config (`MORE_POINTS = True`)
+The console display is based on pickle file data stored inside the cell ids.  The web.py map uses the database.   Known are spawn points that it knows the cycle for, unknown/mysteries are spawn points that it doesn't know the cycle for. GetMapObjects returns a list of spawn points for S2 cells. Monocle will add those to the more queue so that it has places to go when runs out of unknown or if enabled in the config (`MORE_POINTS = True`)
 
 **Q. Why are there no or only a few Pokemon shown on my map?**
 
@@ -102,7 +102,7 @@ The map only shows Pokemon for known spawns, so if you have just started scannin
 
 **Q. What does the `--no-pickle` flag do?**
 
-This mode tells Pokeminer to skip loading cell points from the pickle files (and use the database instead).  If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in `spawns.pickle`.      Cell (MORE) points don't show up on the map.
+This mode tells Monocle to skip loading cell points from the pickle files (and use the database instead).  If you disable MORE_POINTS, it is a good idea to use `--no-pickle`.  It is also a good idea to use `--no-pickle` if you change or constrict your scan area since there will likely be mystery points from the old area in `spawns.pickle`.      Cell (MORE) points don't show up on the map.
 
 **Q. What does the `--bootstrap` flag do?**
 
@@ -136,7 +136,7 @@ NOTIFY_IDS = None
 NOTIFY_RANKING = None
 ALWAYS_NOTIFY_IDS = tuple(range(1, 152))
 ```
-But, it would be better to enable some filtering in Pokeminer so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
+But, it would be better to enable some filtering in Monocle so that it can skip sending stuff to the webhook that will be ignored anyways.  One option would be putting everything in NOTIFY_IDS and overriding their rarity scores.
 
 For example:
 ```
