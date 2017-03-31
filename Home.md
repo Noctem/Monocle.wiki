@@ -73,6 +73,9 @@ Dots meaning:
 ```
 Other letters: various errors and procedures
 
+**Q. What is the TTH of a spawn point?**
+Time_Til_Hidden, which means the exact time when a Pokemon despawns.
+
 **Q. How long will it take to find 100% TTH?**
 
 Depends mostly on the number of workers for the spawnpoint density you have (varies widely).  It will be however long it takes for a worker to go to the same point often enough to get the last 90s of the spawn.  The last 90s is the only time when a valid TTH is sent by Niantic to the client.
