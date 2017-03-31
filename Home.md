@@ -88,7 +88,7 @@ git checkout multihash
 ```
 Note: aiopogo's (and pgoapi's) mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
-**Q. Can I run multiple instances of Pokeminer?**
+**Q. Can I run multiple instances of Monocle?**
 
 Yes, for now the easiest thing is to copy the contents (except pickle files) to a separate directory.  In Windows, you will also need to define a unique `MANAGER_ADDRESS` in config.py for each instance.
 
