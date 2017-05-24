@@ -158,3 +158,15 @@ NOTIFY_IDS = tuple(range(1, 152))
 IGNORE_RARITY = True
 ```
 [_more examples needed here_]
+
+**Q: How do I setup multiple Polygons for my scan boundaries?**
+
+This is how the format for MultiPolygon should look in the config.py
+```
+from shapely.geometry import MultiPolygon
+
+a = [(0, 0), (0, 1), (1, 1), (1, 0), (0, 0)]
+b = [(1, 1), (1, 2), (2, 2), (2, 1), (1, 1)]
+
+BOUNDARIES = MultiPolygon([[a, []], [b, []]])
+```
