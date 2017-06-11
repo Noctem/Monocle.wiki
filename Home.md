@@ -82,9 +82,9 @@ Depends mostly on the number of workers for the spawnpoint density you have (var
 
 **Q. Can I use multiple hash keys?**
 
-The *multihash* branch has basic support for that. More thorough support will be added to the develop branch later.
-```bash
-git checkout multihash
+Yes.
+```python
+HASH_KEY = ('KEY1','KEY2')
 ```
 Note: aiopogo's (and pgoapi's) mechanism for keeping track of maximum and remaining hashes only applies to the most recently used key, so you'll have a little weirdness with those stats jumping between keys.
 
