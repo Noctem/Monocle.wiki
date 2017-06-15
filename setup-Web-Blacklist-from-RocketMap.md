@@ -1,5 +1,7 @@
 # RocketMap provides a Blacklist to lock out some Apps / Pages who are collecting your data from your page
 
+**Note: do not use this if you have your page run over Cloudflare, some Cloudflare IPs are in this blacklist!**
+
 the following command will create a blacklist set which is used by the firewall to lock them out
 ```bash
 ipset create blacklist hash:net
