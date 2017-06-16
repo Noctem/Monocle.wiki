@@ -36,7 +36,7 @@ curl https://blist.devkat.org/blacklist.json \
 echo "allow all;" > /etc/nginx/snippets/blacklist.conf
 ipset list blacklist | grep -oE "^[1-9][0-9]*(\.0|\.[1-9][0-9]*){3}/[1-9][0-9]*$" \
     | while read RANGE; do
-    echo "deny $RANGE;" >> /etc/nginx/snippets/blacklist.conf
+    echo "deny \$RANGE;" >> /etc/nginx/snippets/blacklist.conf
 done
 EOF
 chmod +x /usr/local/bin/update-rm-blacklist
