@@ -76,7 +76,6 @@ server {
 ```
 Please replace the following parts:
 * `/path/to/your/webroot`
-* `/path/to/monocle/static`
 * `/path/to/your/ssl/cert`
 * `/path/to/your/ssl/key`
 
