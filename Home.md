@@ -4,6 +4,8 @@
 
 The `develop` branch changes almost daily.  To ensure you are on the most recent `develop` build, from your base monocle directory:
 ```
+git clone https://github.com/Noctem/Monocle.git
+cd Monocle
 git checkout develop
 git pull
 pip3 install -U -r requirements.txt
